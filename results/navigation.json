@@ -1,0 +1,94 @@
+{
+  "a_star": {
+    "success": 1.0,
+    "path_ratio": 1.0,
+    "seconds": 1
+  },
+  "greedy_heuristic": {
+    "success": 0.726,
+    "path_ratio": 1.0,
+    "seconds": 3
+  },
+  "original_blind_manhattan": {
+    "success": 0.0,
+    "path_ratio": NaN,
+    "seconds": 254
+  },
+  "local_view_manhattan": {
+    "success": 0.386,
+    "path_ratio": 1.0061546991136787,
+    "seconds": 348
+  },
+  "memory_manhattan": {
+    "success": 0.32,
+    "path_ratio": 1.1119053691428,
+    "seconds": 277
+  },
+  "memory_geodesic": {
+    "success": 0.82,
+    "path_ratio": 1.0351460409658249,
+    "seconds": 254
+  },
+  "pso": {
+    "best": {
+      "log10_lr": -3.3643122644874044,
+      "gamma": 0.9506978237971497,
+      "hidden": 177.38015567490822,
+      "eps_decay_frac": 0.3099894342875642
+    },
+    "val_success_at_pso_budget": 0.975,
+    "history": [
+      [
+        0,
+        0.95
+      ],
+      [
+        1,
+        0.96
+      ],
+      [
+        2,
+        0.96
+      ],
+      [
+        3,
+        0.96
+      ],
+      [
+        4,
+        0.975
+      ]
+    ],
+    "seconds": 2143
+  },
+  "default_seed0": {
+    "success": 0.82,
+    "path_ratio": 1.0351460409658249,
+    "seconds": 245
+  },
+  "default_seed1": {
+    "success": 0.836,
+    "path_ratio": 1.052450527223356,
+    "seconds": 244
+  },
+  "default_seed2": {
+    "success": 0.81,
+    "path_ratio": 1.0449159618810235,
+    "seconds": 245
+  },
+  "pso_tuned_seed0": {
+    "success": 0.964,
+    "path_ratio": 1.0086070488495973,
+    "seconds": 263
+  },
+  "pso_tuned_seed1": {
+    "success": 0.984,
+    "path_ratio": 1.0097168164982333,
+    "seconds": 261
+  },
+  "pso_tuned_seed2": {
+    "success": 0.988,
+    "path_ratio": 1.0143144441846093,
+    "seconds": 262
+  }
+}

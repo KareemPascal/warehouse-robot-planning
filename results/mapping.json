@@ -1,0 +1,38 @@
+{
+  "frontier": {
+    "final_coverage_mean": 1.0,
+    "final_coverage_min": 1.0,
+    "steps_to_95pct": [
+      170,
+      200,
+      160,
+      210,
+      220,
+      240,
+      240,
+      160,
+      220,
+      200
+    ],
+    "false_occupied_max": 0.0,
+    "false_free_max": 0.0
+  },
+  "random": {
+    "final_coverage_mean": 0.8838357921744707,
+    "final_coverage_min": 0.586914688903143,
+    "steps_to_95pct": [
+      null,
+      null,
+      740,
+      2720,
+      1650,
+      2920,
+      null,
+      null,
+      1750,
+      null
+    ],
+    "false_occupied_max": 0.0,
+    "false_free_max": 0.0
+  }
+}

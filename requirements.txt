@@ -1,0 +1,6 @@
+numpy>=2.0
+torch>=2.2
+matplotlib>=3.8
+pygame>=2.5
+pillow>=10.0
+pytest>=8.0
